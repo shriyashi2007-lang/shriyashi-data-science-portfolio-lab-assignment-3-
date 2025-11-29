@@ -1,0 +1,170 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    scroll-behavior: smooth;
+}
+
+/* Header */
+.header {
+    background: #003d99;
+    color: white;
+    padding: 1.2rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header a {
+    color: white;
+    margin-left: 1rem;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+.header a:hover {
+    opacity: 0.7;
+}
+
+.section {
+    margin: 2px auto;
+    width: 80%;
+}
+*h1{
+    text-align: center;
+    margin-top: 1rem;
+    color: #003d99;
+}*
+*h2{
+    text-align: center;
+    margin-top: 0.5rem;
+    color: #c1438b;
+}*
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; /* circular image */
+    object-fit: cover;
+    margin-bottom: 1rem;
+    border: 3px solid #003d99;
+}
+
+.about {
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    animation: fadeIn 1.8s ease;
+}
+
+/* SKILLS (Flexbox) */
+.skills-box {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.skill {
+    background: #003d99;
+    color: white;
+    flex: 1;
+    padding: 2rem 1rem;
+    text-align: center;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    transition: transform 0.3s;
+}
+
+.skill:hover {
+    transform: scale(1.07);
+}
+
+.skill span {
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+/* PROJECTS (CSS Grid) */
+.project-grid {
+    display: grid;
+    margin-top: 1rem;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+}
+
+.project-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    animation: fadeInUp 1.5s ease;
+}
+
+/* Keyframe Animations */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* CONTACT */
+.contact form {
+    width: 300px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.contact input,
+.contact textarea {
+    margin-bottom: 1rem;
+    padding: 0.8rem;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+}
+
+.btn {
+    background: #003d99;
+    color: white;
+    padding: 0.8rem;
+    border: none;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #002d70;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    background: #003d99;
+    color: white;
+    padding: 1rem;
+}
+
+.back {
+    display: inline-block;
+    margin-top: 0.5rem;
+    padding: 0.5rem 1rem;
+    background: #002d70;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+/* RESPONSIVE (Media Query) */
+@media (max-width: 600px) {
+    .skills-box {
+        flex-direction: column;
+    }
+}
